@@ -31,9 +31,9 @@ A mobile-first PHP and MySQL app for field visits, check-ins and orders.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ayush-keshri-world/CP-Algo"><img src="./assets/algo.svg" width="100%" alt="CP-Algo project card" /></a>
-<br/><strong><a href="https://github.com/ayush-keshri-world/CP-Algo">CP-Algo</a></strong><br/>
-A collection of algorithms for competitive programming practice.
+<a href="https://github.com/ayush-keshri-world/Revine"><img src="./assets/revine.svg" width="100%" alt="Revine project card" /></a>
+<br/><strong><a href="https://github.com/ayush-keshri-world/Revine">Revine</a></strong><br/>
+A Next.js application. Repository access is private.
 </td>
 <td width="50%" valign="top">
 <strong>Explore the code</strong><br/>
