@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Ayush Keshri, Backend Developer">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b32"/><stop offset=".55" stop-color="#101b30"/><stop offset="1" stop-color="#123344"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#53d8e8"/><stop offset="1" stop-color="#6b91ff"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#79b5ce" stroke-opacity=".10"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#2b8daa" stop-opacity=".28"/><stop offset="1" stop-color="#2b8daa" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="320" rx="18" fill="url(#grid)"/>
+<ellipse cx="810" cy="160" rx="230" ry="155" fill="url(#glow)"/>
+<g fill="none" stroke="#4e91b0" stroke-width="1.5" opacity=".65">
+ <path d="M630 82h65l40 40h51l38-38h92"/>
+ <path d="M610 160h96l37-37h43l40 40h115"/>
+ <path d="M630 238h65l40-40h51l38 38h92"/>
+ <path d="M735 122v76m91-35v73m-91-38 51-75"/>
+</g>
+<g fill="#67dbea">
+ <circle cx="630" cy="82" r="3"/><circle cx="610" cy="160" r="3"/><circle cx="630" cy="238" r="3"/>
+ <circle cx="916" cy="84" r="3"/><circle cx="941" cy="163" r="3"/><circle cx="916" cy="236" r="3"/>
+</g>
+<g fill="#132d40" stroke="#66d9e8" stroke-width="2">
+ <rect x="720" y="107" width="30" height="30" rx="7"/>
+ <rect x="771" y="108" width="30" height="30" rx="7"/>
+ <rect x="811" y="148" width="30" height="30" rx="7"/>
+ <rect x="720" y="183" width="30" height="30" rx="7"/>
+</g>
+<g fill="#6ee4ee"><circle cx="735" cy="122" r="4"/><circle cx="786" cy="123" r="4"/><circle cx="826" cy="163" r="4"/><circle cx="735" cy="198" r="4"/></g>
+<circle r="4" fill="#a6f5ff"><animateMotion dur="5s" repeatCount="indefinite" path="M630 82h65l40 40h51l40 41h115"/></circle>
+<circle r="3" fill="#a6f5ff"><animateMotion dur="6s" repeatCount="indefinite" path="M630 238h65l40-40h51l38 38h92"/></circle>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+ <text x="48" y="62" fill="#70dce9" font-size="13" letter-spacing="2.8">ENGINEERING PORTFOLIO</text>
+ <text x="48" y="134" fill="#f2f7ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Ayush Keshri</text>
+ <text x="50" y="180" fill="#b9cce2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27">Backend Developer</text>
+ <rect x="50" y="206" width="72" height="3" rx="1.5" fill="url(#accent)"/>
+ <text x="50" y="251" fill="#8eabc5" font-size="16">Java  /  Spring Boot  /  REST APIs</text>
+</g>
+</svg>
