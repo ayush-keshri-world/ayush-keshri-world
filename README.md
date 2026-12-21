@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/hero.svg" width="100%" alt="Ayush Keshri, Backend Developer" />
+<img src="./assets/portfolio-hero.svg" width="100%" alt="Ayush Keshri, Backend Developer" />
 
 <br/>
 
